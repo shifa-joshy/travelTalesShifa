@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+#background{
+    background-image: linear-gradient(to right,rgb(134, 182, 254),rgb(37, 153, 207),rgb(141, 182, 232));
+}
+#footer{
+    background-color: rgb(77, 135, 155);
+}
+/* home-user */
+#landingpage{
+    background-image: url('https://images.squarespace-cdn.com/content/v1/5428c2cde4b0e88c57a4c022/1629880776622-2QZ1LXB93GUYD6CIKMQI/edgewaterwanakaPrint-WEBSITE.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#sub{
+    background-color:rgb(164, 186, 129);
+}
+/* index */
+#post{
+    background-color: rgb(234, 179, 107);
+
+}
+.images{
+    transform:rotate(10deg);
+}
+.images:hover{
+    scale: 1.2;
+}
